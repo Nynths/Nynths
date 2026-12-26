@@ -8,7 +8,7 @@ O olho aí em cima não é vídeo. É um programa em Python que calcula luz, có
 
 <a href="https://github.com/Nynths/sync-instaladores"><img src="imagens/sync.png" alt="Tela inicial do Sync, com as metas do dia e a sequência de 23 dias" width="100%"></a>
 
-Um programa de disciplina para Windows. Abre com o PC, cumprimenta e cobra o que você combinou com você. Vidro transparente de verdade, tempo de tela, conselhos tirados dos seus dados e ligação direta com um amigo, sem conta e sem servidor.
+Um programa de disciplina para Windows. Abre com o PC, cumprimenta e cobra o que você combinou com você. Vidro transparente de verdade, tempo de tela, conselhos tirados dos seus dados e ligação direta com um amigo, sem criar conta.
 
 **[Baixar o Sync](https://github.com/Nynths/sync-instaladores/releases/latest)**
 
